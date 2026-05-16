@@ -1,0 +1,17 @@
+ 
+  .box-rigth{
+    color: var(--text);}
+ .box-left {
+     padding: 0 8px; 
+     padding-top: 2px;
+    width: 190px;
+    height: 35px;
+    text-align: center;
+    border-radius: 33px;
+    color: var(--text); 
+    transition: .5s;
+  }
+   .box-left:hover{
+      background-color: var(--bleu );
+   }
+  
